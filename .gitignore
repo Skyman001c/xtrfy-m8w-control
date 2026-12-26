@@ -1,0 +1,16 @@
+# Local EEPROM backups & caches (personal hardware dumps)
+backups/
+*.backup.json
+
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
